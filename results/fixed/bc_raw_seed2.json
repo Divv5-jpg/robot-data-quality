@@ -1,0 +1,10 @@
+{
+  "success_rate": 0.73,
+  "mean_return": 11.820773056645528,
+  "episodes": 100,
+  "eval_states": "data/eval_start_states.npz",
+  "method": "bc",
+  "dataset": "raw",
+  "seed": 2,
+  "checkpoint": "checkpoints\\fixed\\bc_raw_seed2\\bc.pt"
+}

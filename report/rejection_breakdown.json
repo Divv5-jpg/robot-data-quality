@@ -1,0 +1,73 @@
+{
+  "total_episodes": 600,
+  "rejected_count": 197,
+  "kept_count": 403,
+  "jerk_threshold": 0.1194734566065723,
+  "generation_note": "expert = first num_expert episodes (index < 400), noisy = rest",
+  "by_generation": {
+    "expert": {
+      "total": 400,
+      "rejected": 0,
+      "kept": 400
+    },
+    "noisy": {
+      "total": 200,
+      "rejected": 197,
+      "kept": 3
+    }
+  },
+  "rejected_by_generation": {
+    "expert": 0,
+    "noisy": 197
+  },
+  "rejected_by_outcome": {
+    "failed": 196,
+    "succeeded": 1
+  },
+  "reason_counts": {
+    "task_failure": 196,
+    "high_jerk": 99,
+    "outlier": 5
+  },
+  "reason_by_generation": {
+    "task_failure": {
+      "expert": 0,
+      "noisy": 196
+    },
+    "high_jerk": {
+      "expert": 0,
+      "noisy": 99
+    },
+    "outlier": {
+      "expert": 0,
+      "noisy": 5
+    }
+  },
+  "reason_by_outcome": {
+    "task_failure": {
+      "failed": 196,
+      "succeeded": 0
+    },
+    "high_jerk": {
+      "failed": 98,
+      "succeeded": 1
+    },
+    "outlier": {
+      "failed": 5,
+      "succeeded": 0
+    }
+  },
+  "crosstab_generation_outcome": {
+    "expert_failed": 0,
+    "expert_succeeded": 0,
+    "noisy_failed": 196,
+    "noisy_succeeded": 1
+  },
+  "reason_combinations": {
+    "task_failure": 95,
+    "high_jerk+task_failure": 96,
+    "outlier+task_failure": 3,
+    "high_jerk+outlier+task_failure": 2,
+    "high_jerk": 1
+  }
+}

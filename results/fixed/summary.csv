@@ -1,0 +1,7 @@
+method,dataset,n_seeds,success_mean,success_std,return_mean,return_std
+bc,filtered,3,0.9000,0.0300,8.4816,0.2009
+bc,random,3,0.7333,0.1102,9.3224,1.2034
+bc,raw,3,0.5733,0.2801,10.1328,1.6271
+iql,filtered,3,0.9833,0.0115,8.9761,0.1226
+iql,random,3,0.8133,0.0503,10.3531,0.3419
+iql,raw,3,0.8733,0.0929,10.2600,0.7289

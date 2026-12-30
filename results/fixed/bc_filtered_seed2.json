@@ -1,0 +1,10 @@
+{
+  "success_rate": 0.9,
+  "mean_return": 8.679145205532295,
+  "episodes": 100,
+  "eval_states": "data/eval_start_states.npz",
+  "method": "bc",
+  "dataset": "filtered",
+  "seed": 2,
+  "checkpoint": "checkpoints\\fixed\\bc_filtered_seed2\\bc.pt"
+}

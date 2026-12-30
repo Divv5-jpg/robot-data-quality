@@ -1,0 +1,10 @@
+{
+  "success_rate": 0.9,
+  "mean_return": 9.859139125406184,
+  "episodes": 100,
+  "eval_states": "data/eval_start_states.npz",
+  "method": "iql",
+  "dataset": "raw",
+  "seed": 2,
+  "checkpoint": "checkpoints\\fixed\\iql_raw_seed2\\rl.pt"
+}

@@ -1,0 +1,12 @@
+Data Quality Report
+===================
+total_episodes: 600
+high_quality_count: 403
+rejected_count: 197
+rejection_rate: 0.3283333333333333
+jerk_threshold: 0.1194734566065723
+reason_counts: {'task_failure': 196, 'high_jerk': 99, 'outlier': 5}
+raw_success_rate: 0.6733333333333333
+clean_success_rate: 1.0
+raw_mean_jerk: 0.08198385715358138
+clean_mean_jerk: 0.06355235210518619

@@ -1,0 +1,116 @@
+{
+  "bc|filtered": {
+    "method": "bc",
+    "dataset": "filtered",
+    "n_seeds": 3,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "success_mean": 0.9,
+    "success_std": 0.030000000000000027,
+    "return_mean": 8.48161656455593,
+    "return_std": 0.20089445096759231,
+    "success_per_seed": [
+      0.93,
+      0.87,
+      0.9
+    ]
+  },
+  "bc|random": {
+    "method": "bc",
+    "dataset": "random",
+    "n_seeds": 3,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "success_mean": 0.7333333333333334,
+    "success_std": 0.110151410945722,
+    "return_mean": 9.322438165710231,
+    "return_std": 1.2033655590569425,
+    "success_per_seed": [
+      0.68,
+      0.86,
+      0.66
+    ]
+  },
+  "bc|raw": {
+    "method": "bc",
+    "dataset": "raw",
+    "n_seeds": 3,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "success_mean": 0.5733333333333334,
+    "success_std": 0.28005951748393293,
+    "return_mean": 10.132780368105555,
+    "return_std": 1.6270863603483796,
+    "success_per_seed": [
+      0.25,
+      0.74,
+      0.73
+    ]
+  },
+  "iql|filtered": {
+    "method": "iql",
+    "dataset": "filtered",
+    "n_seeds": 3,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "success_mean": 0.9833333333333334,
+    "success_std": 0.011547005383792525,
+    "return_mean": 8.976078867924741,
+    "return_std": 0.12261138880145407,
+    "success_per_seed": [
+      0.97,
+      0.99,
+      0.99
+    ]
+  },
+  "iql|random": {
+    "method": "iql",
+    "dataset": "random",
+    "n_seeds": 3,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "success_mean": 0.8133333333333334,
+    "success_std": 0.050332229568471644,
+    "return_mean": 10.353082589787384,
+    "return_std": 0.34189483562876627,
+    "success_per_seed": [
+      0.76,
+      0.86,
+      0.82
+    ]
+  },
+  "iql|raw": {
+    "method": "iql",
+    "dataset": "raw",
+    "n_seeds": 3,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "success_mean": 0.8733333333333334,
+    "success_std": 0.09291573243177566,
+    "return_mean": 10.26004641646941,
+    "return_std": 0.7289290324026222,
+    "success_per_seed": [
+      0.77,
+      0.95,
+      0.9
+    ]
+  }
+}
