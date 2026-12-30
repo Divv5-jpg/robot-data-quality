@@ -1,4 +1,4 @@
-# How Does Data Quality Affect Deep RL Performance?
+# How Does Data Quality Affect Imitation Learning and Offline RL Performance?
 
 ## Task
 Simulated 2D pick-and-place: move an object to a target within 80 steps.
@@ -62,11 +62,13 @@ GIF of a successful filtered-data IQL rollout: `report/rollout_filtered.gif`
 ## Findings
 - With the fixed evaluation, filtered data is best for both methods:
   BC 0.900, IQL 0.983.
-- Random removal is in the middle: BC 0.733, IQL 0.813.
-- Raw data is worst for BC (0.573) and for IQL (0.873).
-- The leak raised the old numbers, especially filtered data
-  (BC 0.99 -> 0.900, IQL 1.00 -> 0.983). The new numbers are lower and
-  more trustworthy.
+- BC: random removal (0.733) falls between raw (0.573) and filtered (0.900).
+- IQL: random removal (0.813) is lowest, below raw (0.873).
+- Raw data is worst for BC (0.573). For IQL, raw (0.873) is second
+  best, just below filtered (0.983).
+- The old numbers are not comparable to the new ones. The seed count and
+  the start states both changed, and BC raw went up (0.41 -> 0.573).
+  So the leak did not simply raise the old numbers.
 - BC raw has high variance across seeds (0.25 to 0.74).
 
 ## Limitations
@@ -74,6 +76,11 @@ GIF of a successful filtered-data IQL rollout: `report/rollout_filtered.gif`
 - Only 3 training seeds; std over 3 seeds is noisy.
 - Random removal uses one fixed dropped set (seed 0), not one per seed.
 - Expert demonstrations are scripted, not human.
+- The filter removes rejected episodes by score. All 197 rejected episodes
+  are noisy, and 196 of them failed the task. So the results mainly show
+  that removing failed demonstrations helps, not that smoothness scoring
+  helps. Filtering on task success alone and comparing would be a better
+  next experiment.
 - IQL hyperparameters were not tuned per dataset; the old leaky IQL
   checkpoint was trained with 5000 steps as well, but the old and new
   numbers also differ because the evaluation start states changed.

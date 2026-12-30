@@ -1,4 +1,4 @@
-# Physical AI Data Quality and Deep RL
+# Physical AI: Imitation Learning and Offline RL
 
 A small end-to-end project: collect pick-and-place demonstrations in a built-in
 2D simulator, run an automated data quality pipeline, and compare BC (imitation
@@ -77,9 +77,17 @@ marked leaky. The fix uses a new fixed set of 100 start states and checks the
 actual states against all 600 collected episodes, failing on any overlap.
 Old leaky: BC 0.41/0.99 (raw/filtered), IQL 0.85/1.00.
 New fixed: see table above.
+The old numbers are not comparable to the new ones: the seed count and the
+start states both changed, and BC raw went up (0.41 -> 0.573). So the leak
+did not simply raise the old numbers.
 
 ## Limitations
 - Small 2D simulator, 80-step horizon, scripted expert.
 - Only 3 training seeds.
 - Random removal uses one fixed dropped set.
+- The filter removes rejected episodes by score. All 197 rejected episodes
+  are noisy, and 196 of them failed the task. So the results mainly show
+  that removing failed demonstrations helps, not that smoothness scoring
+  helps. Filtering on task success alone and comparing would be a better
+  next experiment.
 - The GIF is a simple 2D plot, not a 3D robot render.
